@@ -1,0 +1,17 @@
+# Environment variables (secrets)
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+
+# Logs (optional)
+*.log
