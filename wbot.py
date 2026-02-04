@@ -7,6 +7,7 @@ from datetime import datetime, time as dtime
 import pytz
 import os
 # ================= CONFIG =================
+from keep_alive import keep_alive
 from dotenv import load_dotenv
 load_dotenv()
 
@@ -14,7 +15,7 @@ TOKEN = os.environ["TOKEN"]
 APPLICATION_ID = int(os.environ["APPLICATION_ID"])
 GUILD_ID = int(os.environ["GUILD_ID"])
 CHANNEL_ID = int(os.environ["CHANNEL_ID"])
-
+keep_alive()
 
 PAGE_URL = "https://abc30.com/post/foggy-day-school-schedules-fog-tracker-abc30-showing-central-california-conditions-todays/381675/"
 
@@ -60,7 +61,7 @@ def download_image(url):
 # ---------- Time window ----------
 def is_within_window():
     now = datetime.now(TIMEZONE).time()
-    return dtime(6, 0) <= now <= dtime(12, 0)
+    return dtime(6, 0) <= now <= dtime(9, 0)
 
 # ---------- Background loop ----------
 async def fog_loop():
